@@ -1,0 +1,14 @@
+{
+  "websiteURL": "https://faucet.testnet.riselabs.xyz",
+  "faucetApiBase": "https://faucet-api.riselabs.xyz",
+  "tokensPath": "/faucet/tokens",
+  "claimPath": "/faucet/multi-request",
+  "sitekey": "0x4AAAAAABDerdTw43kK5pDL",
+  "antiCaptchaApiKey": "872a5ba00f5760c552d44571ad480508",
+
+  "timeoutMs": 20000,
+  "delayPerWalletSec": 10,
+
+  "loopEnabled": true,
+  "loopEveryHours": 8
+}

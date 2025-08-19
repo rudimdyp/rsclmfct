@@ -1,0 +1,168 @@
+[
+  {
+    "wallet": "0x336936B347DFF65DaB843b71F596AA4e73bcc935",
+    "proxy": "http://38c8yv7wamewpzd:fzrjrztojgivhys@rp.scrapegw.com:6060",
+    "token": "ETH",
+    "result": {
+      "success": true,
+      "data": {
+        "results": [
+          {
+            "success": true,
+            "tokenSymbol": "ETH",
+            "tx": "https://explorer.testnet.riselabs.xyz/tx/0x7871be8b1eee62731f689255c9140a217349a6b239f8d2ff582847b02b4f13c7",
+            "amount": "0.00100000",
+            "token": {
+              "symbol": "ETH",
+              "name": "Ethereum"
+            },
+            "txHash": "0x7871be8b1eee62731f689255c9140a217349a6b239f8d2ff582847b02b4f13c7"
+          }
+        ],
+        "summary": {
+          "total": 1,
+          "succeeded": 1,
+          "failed": 0
+        }
+      }
+    },
+    "time": "2025-08-19T07:30:30.914Z"
+  },
+  {
+    "wallet": "0x336936B347DFF65DaB843b71F596AA4e73bcc935",
+    "proxy": "http://38c8yv7wamewpzd:fzrjrztojgivhys@rp.scrapegw.com:6060",
+    "token": "MOG",
+    "result": {
+      "success": true,
+      "data": {
+        "results": [
+          {
+            "success": true,
+            "tokenSymbol": "MOG",
+            "tx": "https://explorer.testnet.riselabs.xyz/tx/0x1cd4d634d73d7b40c04608eefb2eb7c5a037e576d086b96cdafb50cbf8e4f32d",
+            "amount": "1000.00000000",
+            "token": {
+              "symbol": "MOG",
+              "name": "Mog Coin"
+            },
+            "txHash": "0x1cd4d634d73d7b40c04608eefb2eb7c5a037e576d086b96cdafb50cbf8e4f32d"
+          }
+        ],
+        "summary": {
+          "total": 1,
+          "succeeded": 1,
+          "failed": 0
+        }
+      }
+    },
+    "time": "2025-08-19T07:31:02.845Z"
+  },
+  {
+    "wallet": "0x336936B347DFF65DaB843b71F596AA4e73bcc935",
+    "proxy": "http://38c8yv7wamewpzd:fzrjrztojgivhys@rp.scrapegw.com:6060",
+    "token": "PEPE",
+    "result": {
+      "success": true,
+      "data": {
+        "results": [
+          {
+            "success": false,
+            "tokenSymbol": "PEPE",
+            "message": "Faucet is out of PEPE funds"
+          }
+        ],
+        "summary": {
+          "total": 1,
+          "succeeded": 0,
+          "failed": 1
+        }
+      }
+    },
+    "time": "2025-08-19T07:31:32.683Z"
+  },
+  {
+    "wallet": "0x336936B347DFF65DaB843b71F596AA4e73bcc935",
+    "proxy": "http://38c8yv7wamewpzd:fzrjrztojgivhys@rp.scrapegw.com:6060",
+    "token": "RISE",
+    "result": {
+      "success": false,
+      "message": "write EPROTO 38350000:error:0A00010B:SSL routines:ssl3_get_record:wrong version number:c:\\ws\\deps\\openssl\\openssl\\ssl\\record\\ssl3_record.c:355:\n"
+    },
+    "time": "2025-08-19T07:32:16.639Z"
+  },
+  {
+    "wallet": "0x336936B347DFF65DaB843b71F596AA4e73bcc935",
+    "proxy": "http://38c8yv7wamewpzd:fzrjrztojgivhys@rp.scrapegw.com:6060",
+    "token": "USDC",
+    "result": {
+      "success": true,
+      "data": {
+        "results": [
+          {
+            "success": false,
+            "tokenSymbol": "USDC",
+            "message": "Faucet is out of USDC funds"
+          }
+        ],
+        "summary": {
+          "total": 1,
+          "succeeded": 0,
+          "failed": 1
+        }
+      }
+    },
+    "time": "2025-08-19T07:32:58.625Z"
+  },
+  {
+    "wallet": "0x336936B347DFF65DaB843b71F596AA4e73bcc935",
+    "proxy": "http://38c8yv7wamewpzd:fzrjrztojgivhys@rp.scrapegw.com:6060",
+    "token": "USDT",
+    "result": {
+      "success": true,
+      "data": {
+        "results": [
+          {
+            "success": false,
+            "tokenSymbol": "USDT",
+            "message": "Faucet is out of USDT funds"
+          }
+        ],
+        "summary": {
+          "total": 1,
+          "succeeded": 0,
+          "failed": 1
+        }
+      }
+    },
+    "time": "2025-08-19T07:33:38.436Z"
+  },
+  {
+    "wallet": "0x336936B347DFF65DaB843b71F596AA4e73bcc935",
+    "proxy": "http://38c8yv7wamewpzd:fzrjrztojgivhys@rp.scrapegw.com:6060",
+    "token": "WBTC",
+    "result": {
+      "success": true,
+      "data": {
+        "results": [
+          {
+            "success": true,
+            "tokenSymbol": "WBTC",
+            "tx": "https://explorer.testnet.riselabs.xyz/tx/0x8e8dded104461279f8fd334d17b1e78c1519bdacf76e53febf6f9091fa49a717",
+            "amount": "0.00050000",
+            "token": {
+              "symbol": "WBTC",
+              "name": "Wrapped Bitcoin"
+            },
+            "txHash": "0x8e8dded104461279f8fd334d17b1e78c1519bdacf76e53febf6f9091fa49a717"
+          }
+        ],
+        "summary": {
+          "total": 1,
+          "succeeded": 1,
+          "failed": 0
+        }
+      }
+    },
+    "time": "2025-08-19T07:34:23.850Z"
+  }
+]
